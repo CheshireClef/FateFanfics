@@ -487,7 +487,7 @@ emmm怎么回事原po难道已经销号跑路了吗……总之灵感来源是�
 
 > 也许BGM可以是枪花的November Rain？
 >
-> 又要凑齐PF的Money又要致敬雨中曲和枪花的November Rain会不会太贪心了233
+> 又要凑齐PF的Money又要致敬雨中曲和枪花的November Rain还有小丑回魂会不会太贪心了233
 
 ## 番外二 你们真的不能努力上个本垒吗
 
